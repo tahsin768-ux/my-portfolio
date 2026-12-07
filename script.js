@@ -26,7 +26,7 @@ function type() {
             w = (w + 1) % words.length;
         }
     }
-    setTimeout(type, deleting ? 50 : 100);
+    setTimeout(type, deleting ? 10 : 100);
 }
 
 type();
